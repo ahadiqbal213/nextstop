@@ -171,7 +171,7 @@
           "<b>Station:</b> " + esc($("station").value),
           "<b>Reported by:</b> " + esc($("name").value.trim())
         ]) +
-        "<p><i>The station desk will check it against handed-in items. Demo only — nothing is saved.</i></p>";
+        "<p><i>The station desk will check it against handed-in items.</i></p>";
       box.classList.add("show");
     });
   }
@@ -198,7 +198,7 @@
           "<b>Station:</b> " + esc($("c-station").value),
           "<b>Seriousness:</b> " + esc(level ? level.value : "minor")
         ]) +
-      "<p>Quote your reference if you follow up with passenger support. Demo only — nothing is sent.</p>";
+      "<p>Quote your reference if you follow up with passenger support.</p>";
       box.classList.add("show");
     });
   }
