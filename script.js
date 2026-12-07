@@ -52,7 +52,7 @@
      BOOKING — fare calculation + confirmation panel
      ============================================================ */
   function calculatePrice(ticketType, passengers) {
-    var pricePerPerson = 30; // flat Red Line Metrobus fare (Rs. 30)
+    var pricePerPerson = 30; // flat fare per passenger (Rs. 30)
     if (ticketType === "return") { pricePerPerson = 60; }
     return pricePerPerson * passengers;
   }
