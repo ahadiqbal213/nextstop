@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NextStop — Booking</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="logo.jpg" alt="NextStop logo">
+      <span class="brand-name">NEXTSTOP</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="booking.html" class="active" aria-current="page">Booking</a>
+      <a href="terminals.html">Terminals</a>
+      <a href="lost-found.html">Lost & Found</a>
+      <a href="complaints.html">Complaints</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">red line · saddar – pak secretariat</p>
+      <h1>Book your metro ticket.</h1>
+      <p class="lead">Flat fare Rs. 30 per person, Rs. 60 for a return. Pick your stations, date and number of passengers — the fare is calculated for you.</p>
+      <ul class="badges">
+        <li>Rs. 30 single</li>
+        <li>Rs. 60 return</li>
+        <li>All 24 stations</li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <h2>Booking details</h2>
+      <p class="required-note">Fields marked * are required.</p>
+
+      <form id="booking-form">
+        <div class="field">
+          <label for="passanger-name">Name *</label>
+          <input type="text" id="passanger-name" placeholder="e.g. Ayesha Khan" required>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="from-station">From station *</label>
+            <select id="from-station" required>
+              <option>Saddar</option>
+              <option>Marrir Chowk</option>
+              <option>Liaquat Bagh</option>
+              <option>Committee Chowk</option>
+              <option>Waris Khan</option>
+              <option>Chandni Chowk</option>
+              <option>Rehmanabad</option>
+              <option>6th Road</option>
+              <option>Shamsabad</option>
+              <option>Faizabad</option>
+              <option>IJP</option>
+              <option>Potohar</option>
+              <option>Khayaban-e-Johar</option>
+              <option>Faiz Ahmed Faiz</option>
+              <option>Kashmir Highway</option>
+              <option>Chaman</option>
+              <option>Ibn-e-Sina</option>
+              <option>Katchery</option>
+              <option>PIMS</option>
+              <option>Stock Exchange</option>
+              <option>7th Avenue</option>
+              <option>Shaheed-e-Millat</option>
+              <option>Parade Ground</option>
+              <option>Pak Secretariat</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="to-station">To station *</label>
+            <select id="to-station" required>
+              <option>Saddar</option>
+              <option>Marrir Chowk</option>
+              <option>Liaquat Bagh</option>
+              <option>Committee Chowk</option>
+              <option>Waris Khan</option>
+              <option>Chandni Chowk</option>
+              <option>Rehmanabad</option>
+              <option>6th Road</option>
+              <option>Shamsabad</option>
+              <option>Faizabad</option>
+              <option>IJP</option>
+              <option>Potohar</option>
+              <option>Khayaban-e-Johar</option>
+              <option>Faiz Ahmed Faiz</option>
+              <option>Kashmir Highway</option>
+              <option>Chaman</option>
+              <option>Ibn-e-Sina</option>
+              <option>Katchery</option>
+              <option>PIMS</option>
+              <option>Stock Exchange</option>
+              <option>7th Avenue</option>
+              <option>Shaheed-e-Millat</option>
+              <option>Parade Ground</option>
+              <option selected>Pak Secretariat</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ticket-type">Ticket type</label>
+            <select id="ticket-type">
+              <option value="single">Single</option>
+              <option value="return">Return</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="passenger-count">Number of passengers *</label>
+            <input type="number" id="passenger-count" min="1" max="99" value="1" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="date">Date *</label>
+          <input type="date" id="date" required>
+        </div>
+
+        <div class="row btn-row">
+          <button type="submit" class="submit-btn" id="book-btn">Book ticket</button>
+          <button type="reset" class="submit-btn alt" id="book-btn-reset">Reset</button>
+        </div>
+      </form>
+
+      <div id="confirmation-box"></div>
+      <p class="note">Demo only. No real ticket is issued — the reference is for this exercise.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="section-inner">
+      <h2>Fares</h2>
+      <div class="cats">
+        <article class="cat">
+          <h3>Single — Rs. 30</h3>
+          <p>One-way ticket for one passenger on the Red Line, Saddar to Pak Secretariat.</p>
+        </article>
+        <article class="cat">
+          <h3>Return — Rs. 60</h3>
+          <p>Two-way ticket for one passenger. Use it any day — the return leg has no expiry.</p>
+        </article>
+        <article class="cat">
+          <h3>One flat fare</h3>
+          <p>Every trip between the 24 Red Line stations costs the same, whatever the distance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="section-inner">
+      <h2>How booking works</h2>
+      <ol class="steps">
+        <li class="step">Fill in your name, stations, date and number of passengers.</li>
+        <li class="step">The fare is calculated for you — Rs. 30 single, Rs. 60 return, per person.</li>
+        <li class="step">You get a booking reference that starts with NS-.</li>
+        <li class="step">Show the reference at the gate. Demo only — no real ticket is issued.</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-big">NEXTSTOP</div>
+    <div class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Dashboard</a>
+        <a href="booking.html">Booking</a>
+        <a href="terminals.html">Terminals</a>
+        <a href="lost-found.html">Lost & Found</a>
+        <a href="complaints.html">Complaints</a>
+      </nav>
+      <span>Front-end demo project. Not a real transport service.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

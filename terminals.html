@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terminals & Stations | NextStop</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="logo.jpg" alt="NextStop logo">
+      <span class="brand-name">NEXTSTOP</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="booking.html">Booking</a>
+      <a href="terminals.html" class="active" aria-current="page">Terminals</a>
+      <a href="lost-found.html">Lost & Found</a>
+      <a href="complaints.html">Complaints</a>
+    </nav>
+  </header>
+
+  <!-- TERMINALS & STATIONS + SEARCH BOX -->
+  <section class="hero">
+    <div>
+      <p class="eyebrow">four lines</p>
+      <h1>Terminals & Stations</h1>
+      <p class="lead">Explore every stop on the Hogwarts & environs metro bus, from Dewdrop to Platform 9¾.</p>
+    </div>
+
+    <form class="form-card finder" id="station-finder">
+      <h2>Find a station</h2>
+      <p class="required-note">Type a name or pick a line. The list updates as you go.</p>
+      <label for="station-search">Station name</label>
+      <input type="search" id="station-search" placeholder="e.g. Supernova">
+      <label for="line-filter">Line</label>
+      <select id="line-filter">
+        <option value="all">All lines</option>
+        <option value="Carriage Line">Carriage Line</option>
+        <option value="Forest Line">Forest Line</option>
+        <option value="Castle Line">Castle Line</option>
+        <option value="Lake Line">Lake Line</option>
+      </select>
+      <button type="submit" class="submit-btn">Search stations</button>
+    </form>
+  </section>
+
+  <!-- MAP -->
+  <section class="map">
+    <img src="map.png" alt="Map of the four NextStop metro lines and their stations">
+  </section>
+
+  <!-- METRO LINES -->
+  <section class="lines-section">
+    <div class="wrap">
+      <h2>Metro lines</h2>
+      <p class="sub">Four lines, with every stop in order.</p>
+      <div class="lines">
+        <div class="line">
+          <h3><span class="bar carriage"></span>Carriage Line</h3>
+          <p>Dewdrop › Meadow › Silverstone › Suzuka › Nirvana › Platform 9¾</p>
+        </div>
+        <div class="line">
+          <h3><span class="bar forest"></span>Forest Line</h3>
+          <p>Stardust › Verstappen › Willow › Roman Empire › Haven › Backrooms</p>
+        </div>
+        <div class="line">
+          <h3><span class="bar castle"></span>Castle Line</h3>
+          <p>Stardust › Seina › Supernova</p>
+        </div>
+        <div class="line">
+          <h3><span class="bar lake"></span>Lake Line</h3>
+          <p>Meadow › Periwinkle › Supernova › Abyss › Oasis › Platform 9¾</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL STATIONS -->
+  <section class="stations">
+    <div class="wrap">
+      <h2>All stations</h2>
+      <p class="count" id="station-count">17 stations</p>
+      <p class="empty" id="no-results" hidden>No stations match your search.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Abyss</h3>
+          <p><i class="dot lake"></i>Lake Line</p>
+        </div>
+        <div class="card">
+          <h3>Backrooms</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+        </div>
+        <div class="card">
+          <h3>Dewdrop</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+        </div>
+        <div class="card">
+          <h3>Haven</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+        </div>
+        <div class="card">
+          <h3>Meadow</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+          <p><i class="dot lake"></i>Lake Line</p>
+          <span class="tag">Interchange</span>
+        </div>
+        <div class="card">
+          <h3>Nirvana</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+        </div>
+        <div class="card">
+          <h3>Oasis</h3>
+          <p><i class="dot lake"></i>Lake Line</p>
+        </div>
+        <div class="card">
+          <h3>Periwinkle</h3>
+          <p><i class="dot lake"></i>Lake Line</p>
+        </div>
+        <div class="card">
+          <h3>Platform 9¾</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+          <p><i class="dot lake"></i>Lake Line</p>
+          <span class="tag">Interchange</span>
+        </div>
+        <div class="card">
+          <h3>Roman Empire</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+        </div>
+        <div class="card">
+          <h3>Seina</h3>
+          <p><i class="dot castle"></i>Castle Line</p>
+        </div>
+        <div class="card">
+          <h3>Silverstone</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+        </div>
+        <div class="card">
+          <h3>Stardust</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+          <p><i class="dot castle"></i>Castle Line</p>
+          <span class="tag">Interchange</span>
+        </div>
+        <div class="card">
+          <h3>Supernova</h3>
+          <p><i class="dot castle"></i>Castle Line</p>
+          <p><i class="dot lake"></i>Lake Line</p>
+          <span class="tag">Interchange</span>
+        </div>
+        <div class="card">
+          <h3>Suzuka</h3>
+          <p><i class="dot carriage"></i>Carriage Line</p>
+        </div>
+        <div class="card">
+          <h3>Verstappen</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+        </div>
+        <div class="card">
+          <h3>Willow</h3>
+          <p><i class="dot forest"></i>Forest Line</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-big">NEXTSTOP</div>
+    <div class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Dashboard</a>
+        <a href="booking.html">Booking</a>
+        <a href="terminals.html">Terminals</a>
+        <a href="lost-found.html">Lost & Found</a>
+        <a href="complaints.html">Complaints</a>
+      </nav>
+      <span>Front-end demo project. Not a real transport service.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

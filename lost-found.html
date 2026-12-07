@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost and Found — NextStop</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="logo.jpg" alt="NextStop logo">
+      <span class="brand-name">NEXTSTOP</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="booking.html">Booking</a>
+      <a href="terminals.html">Terminals</a>
+      <a href="lost-found.html" class="active" aria-current="page">Lost & Found</a>
+      <a href="complaints.html">Complaints</a>
+    </nav>
+  </header>
+
+  <!-- HERO + FORM -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <p class="eyebrow">station desk · demo only</p>
+      <h1>Lost it?<br>Found it?<br>Tell us.</h1>
+      <p class="lead">Left a bag on the train or picked up someone’s umbrella? Fill in the form and we’ll match it with the station desk.</p>
+      <ul class="badges">
+        <li>No account needed</li>
+        <li>All 24 stations</li>
+        <li>Demo only</li>
+      </ul>
+    </div>
+
+    <div class="form-card">
+      <h2>Report an item</h2>
+      <p class="required-note">Fields marked * are required.</p>
+
+      <form id="lf-form">
+
+        <div class="field">
+          <span class="label">I have *</span>
+          <div class="toggle">
+            <input type="radio" id="type-lost" name="type" value="lost" checked>
+            <label for="type-lost">Lost an item</label>
+            <input type="radio" id="type-found" name="type" value="found">
+            <label for="type-found">Found an item</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="item-name">Item name *</label>
+          <input type="text" id="item-name" placeholder="e.g. Black backpack" required>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label class="label" for="category">Category *</label>
+            <select id="category" required>
+              <option value="" disabled selected>Select category</option>
+              <option>Bag</option>
+              <option>Phone</option>
+              <option>Wallet</option>
+              <option>Keys</option>
+              <option>Clothing</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="lf-date">Date *</label>
+            <input type="date" id="lf-date" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label" for="station">Station *</label>
+          <select id="station" required>
+            <option value="" disabled selected>Select station</option>
+            <option>Saddar</option>
+            <option>Marrir Chowk</option>
+            <option>Liaquat Bagh</option>
+            <option>Committee Chowk</option>
+            <option>Waris Khan</option>
+            <option>Chandni Chowk</option>
+            <option>Rehmanabad</option>
+            <option>6th Road</option>
+            <option>Shamsabad</option>
+            <option>Faizabad</option>
+            <option>IJP</option>
+            <option>Potohar</option>
+            <option>Khayaban-e-Johar</option>
+            <option>Faiz Ahmed Faiz</option>
+            <option>Kashmir Highway</option>
+            <option>Chaman</option>
+            <option>Ibn-e-Sina</option>
+            <option>Katchery</option>
+            <option>PIMS</option>
+            <option>Stock Exchange</option>
+            <option>7th Avenue</option>
+            <option>Shaheed-e-Millat</option>
+            <option>Parade Ground</option>
+            <option>Pak Secretariat</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="label" for="description">Description *</label>
+          <textarea id="description" rows="4" placeholder="Colour, brand, size, anything inside, marks or stickers" required></textarea>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label class="label" for="name">Your name *</label>
+            <input type="text" id="name" required>
+          </div>
+          <div class="field">
+            <label class="label" for="contact">Phone or email *</label>
+            <input type="text" id="contact" required>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit report</button>
+
+      </form>
+
+      <div class="ok" id="lf-confirm" role="status"></div>
+      <p class="note">Demo only. Nothing is saved or sent anywhere.</p>
+    </div>
+
+  </section>
+
+  <!-- RECENTLY REPORTED -->
+  <section class="reported">
+    <div class="section-inner">
+      <h2 class="section-title dark">Recently reported</h2>
+
+      <div class="cards">
+        <article class="item-card">
+          <span class="tag orange">Lost</span>
+          <h3>Navy laptop bag</h3>
+          <p>Left on the train heading to Pak Secretariat. Has a grey charger inside.</p>
+          <small>Faizabad · 24 Nov</small>
+        </article>
+
+        <article class="item-card">
+          <span class="tag">Found</span>
+          <h3>Black umbrella</h3>
+          <p>Handed in at the station desk. Wooden handle with a brass cap.</p>
+          <small>PIMS · 25 Nov</small>
+        </article>
+
+        <article class="item-card">
+          <span class="tag orange">Lost</span>
+          <h3>Brown wallet</h3>
+          <p>Contains a student card and a metro pass. Reward offered.</p>
+          <small>Saddar · 23 Nov</small>
+        </article>
+
+        <article class="item-card">
+          <span class="tag">Found</span>
+          <h3>House keys</h3>
+          <p>Three keys on a red ring with a small football charm.</p>
+          <small>Stock Exchange · 26 Nov</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT HAPPENS NEXT -->
+  <section class="next-steps">
+    <div class="section-inner">
+      <h2 class="section-title">What happens next</h2>
+
+      <div class="steps">
+        <div class="step"><span class="num">1</span><p>You send the report with as much detail as you can.</p></div>
+        <div class="step"><span class="num">2</span><p>The station desk checks it against items handed in.</p></div>
+        <div class="step"><span class="num">3</span><p>If there’s a match, you get a call or email to collect it.</p></div>
+        <div class="step"><span class="num">4</span><p>Bring photo ID to the station desk to claim your item.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-big">NEXTSTOP</div>
+    <div class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Dashboard</a>
+        <a href="booking.html">Booking</a>
+        <a href="terminals.html">Terminals</a>
+        <a href="lost-found.html">Lost & Found</a>
+        <a href="complaints.html">Complaints</a>
+      </nav>
+      <span>Front-end demo project. Not a real transport service.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

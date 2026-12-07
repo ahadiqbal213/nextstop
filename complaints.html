@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Complaints — NextStop</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="logo.jpg" alt="NextStop logo">
+      <span class="brand-name">NEXTSTOP</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="booking.html">Booking</a>
+      <a href="terminals.html">Terminals</a>
+      <a href="lost-found.html">Lost & Found</a>
+      <a href="complaints.html" class="active" aria-current="page">Complaints</a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">passenger voice · demo only</p>
+      <h1>Something<br>went<br>wrong?</h1>
+      <p class="lead">Delays, dirty carriages, broken gates or rude service. Tell us what happened and where, and we'll pass it to the right team.</p>
+      <ul class="badges">
+        <li>No account needed</li>
+        <li>Reference number</li>
+        <li>Demo only</li>
+      </ul>
+    </div>
+
+    <form class="form-card" id="complaint-form">
+      <h2>File a complaint</h2>
+      <p class="required-note">Fields marked * are required.</p>
+
+      <div class="row">
+        <div>
+          <label for="c-name">Your name *</label>
+          <input id="c-name" name="name" required placeholder="e.g. Ayesha Khan">
+        </div>
+        <div>
+          <label for="c-contact">Phone or email *</label>
+          <input id="c-contact" name="contact" required placeholder="03XX-XXXXXXX">
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="cat">Issue type *</label>
+          <select id="cat" name="cat" required>
+            <option value="">Select issue type</option>
+            <option>Delay or cancellation</option>
+            <option>Cleanliness</option>
+            <option>Staff behaviour</option>
+            <option>Ticketing or fare</option>
+            <option>Safety or security</option>
+            <option>Accessibility</option>
+            <option>Facilities or equipment</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="complaint-date">Date *</label>
+          <input id="complaint-date" name="date" type="date" required>
+        </div>
+      </div>
+
+      <label for="c-station">Station *</label>
+      <select id="c-station" name="station" required>
+        <option value="">Select station</option>
+        <option>Saddar</option>
+        <option>Marrir Chowk</option>
+        <option>Liaquat Bagh</option>
+        <option>Committee Chowk</option>
+        <option>Waris Khan</option>
+        <option>Chandni Chowk</option>
+        <option>Rehmanabad</option>
+        <option>6th Road</option>
+        <option>Shamsabad</option>
+        <option>Faizabad</option>
+        <option>IJP</option>
+        <option>Potohar</option>
+        <option>Khayaban-e-Johar</option>
+        <option>Faiz Ahmed Faiz</option>
+        <option>Kashmir Highway</option>
+        <option>Chaman</option>
+        <option>Ibn-e-Sina</option>
+        <option>Katchery</option>
+        <option>PIMS</option>
+        <option>Stock Exchange</option>
+        <option>7th Avenue</option>
+        <option>Shaheed-e-Millat</option>
+        <option>Parade Ground</option>
+        <option>Pak Secretariat</option>
+      </select>
+
+      <fieldset>
+        <legend>How serious is it? *</legend>
+        <div class="toggle three">
+          <input type="radio" name="level" id="l-low" value="minor" checked>
+          <label for="l-low">Minor</label>
+          <input type="radio" name="level" id="l-mid" value="moderate">
+          <label for="l-mid">Moderate</label>
+          <input type="radio" name="level" id="l-high" value="urgent">
+          <label for="l-high">Urgent</label>
+        </div>
+      </fieldset>
+
+      <label for="msg">What happened? *</label>
+      <textarea id="msg" name="msg" required placeholder="Tell us what happened, what time, and which train or platform if you know."></textarea>
+
+      <button type="submit" class="submit-btn">Send complaint</button>
+
+      <div class="ok" id="complaint-confirm" role="status"></div>
+      <p class="note">Demo only. Nothing is saved or sent anywhere. For emergencies, call 15.</p>
+    </form>
+  </section>
+
+  <section class="band">
+    <div class="section-inner">
+      <h2>What we handle</h2>
+      <div class="cats">
+        <article class="cat"><h3>Service</h3><p>Late or missed trains, crowding, and unclear announcements.</p></article>
+        <article class="cat"><h3>Stations</h3><p>Cleanliness, lifts, escalators, gates, lighting, and signage.</p></article>
+        <article class="cat"><h3>Staff</h3><p>Behaviour of station staff, guards, or ticket counter teams.</p></article>
+        <article class="cat"><h3>Safety</h3><p>Harassment, theft, unsafe conditions, or anything that worries you.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="section-inner">
+      <h2>What happens next</h2>
+      <ol class="steps">
+        <li class="step">You send the complaint and get a reference number.</li>
+        <li class="step">It's sorted by issue type and urgency, and sent to the right team.</li>
+        <li class="step">A support agent reviews it and contacts you if they need more detail.</li>
+        <li class="step">You get a reply with the outcome, usually within 3 working days.</li>
+      </ol>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-big">NEXTSTOP</div>
+    <div class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Dashboard</a>
+        <a href="booking.html">Booking</a>
+        <a href="terminals.html">Terminals</a>
+        <a href="lost-found.html">Lost & Found</a>
+        <a href="complaints.html">Complaints</a>
+      </nav>
+      <span>Front-end demo project. Not a real transport service.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

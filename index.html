@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NextStop — Dashboard</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="logo.jpg" alt="NextStop logo">
+      <span class="brand-name">NEXTSTOP</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active" aria-current="page">Dashboard</a>
+      <a href="booking.html">Booking</a>
+      <a href="terminals.html">Terminals</a>
+      <a href="lost-found.html">Lost & Found</a>
+      <a href="complaints.html">Complaints</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">welcome aboard · demo only</p>
+      <h1>Welcome to NextStop</h1>
+      <p class="lead">Welcome, passengers! Book your ticket on NextStop and start your journey in just a few taps. Fast, easy and ready when you are.</p>
+      <ul class="badges">
+        <li>No account needed</li>
+        <li>All 24 stations</li>
+        <li>Demo only</li>
+      </ul>
+    </div>
+    <div class="form-card">
+      <h2>Your upcoming tickets</h2>
+      <p class="required-note">You have no upcoming tickets.</p>
+      <form action="booking.html">
+        <button class="submit-btn" type="submit">Book a ticket</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="reported">
+    <div class="section-inner">
+      <h2 class="section-title dark">News: service delays</h2>
+      <div class="cards">
+        <div class="item-card">
+          <span class="tag orange">Amber Line</span>
+          <h3>No service between Stadium and Riverside</h3>
+          <p>Track repair until 6:00 PM. Free shuttle buses are running.</p>
+          <small>Today, 2:10 PM</small>
+        </div>
+        <div class="item-card">
+          <span class="tag">Blue Line</span>
+          <h3>5–8 minute delays</h3>
+          <p>A signal fault near City Hall is slowing trains in both directions.</p>
+          <small>Today, 1:35 PM</small>
+        </div>
+        <div class="item-card">
+          <span class="tag">Red Line</span>
+          <h3>Delays cleared</h3>
+          <p>Normal service has resumed after an earlier door fault at Union Square.</p>
+          <small>Today, 11:50 AM</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="next-steps">
+    <div class="section-inner">
+      <h2 class="section-title">Customer reviews</h2>
+      <p class="lead">Average rating: 4.5 out of 5 (based on 3 reviews)</p>
+      <div class="steps">
+        <div class="step">
+          <span class="num">★★★★★</span>
+          <h3>Easy booking</h3>
+          <p>Booked my ticket in under a minute and the train arrived right on time.</p>
+          <small>Abbas, Red Line</small>
+        </div>
+        <div class="step">
+          <span class="num">★★★★☆</span>
+          <h3>Helpful delay alerts</h3>
+          <p>The news section told me about the Blue Line delay before I left home. Saved me a long wait.</p>
+          <small>Rehan, Blue Line</small>
+        </div>
+        <div class="step">
+          <span class="num">★★★★☆</span>
+          <h3>Good value</h3>
+          <p>Clear prices and comfortable seats. I would like more evening trains.</p>
+          <small>Ahad, Green Line</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-big">NEXTSTOP</div>
+    <div class="foot">
+      <nav aria-label="Footer">
+        <a href="index.html">Dashboard</a>
+        <a href="booking.html">Booking</a>
+        <a href="terminals.html">Terminals</a>
+        <a href="lost-found.html">Lost & Found</a>
+        <a href="complaints.html">Complaints</a>
+      </nav>
+      <span>Front-end demo project. Not a real transport service.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
