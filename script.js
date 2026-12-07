@@ -87,8 +87,7 @@
         "<b>Passengers:</b> " + esc(passengers),
         "<b>Date:</b> " + esc(date),
         "<b>Total Fare:</b> Rs. " + esc(totalPrice)
-      ]) +
-      "<p><i>Note: Front-end demo only. No real ticket issued.</i></p>";
+      ]);
   }
 
   function initBooking() {
